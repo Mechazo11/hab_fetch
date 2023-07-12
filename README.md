@@ -1,6 +1,7 @@
 ---
 license: cc-by-nc-sa-4.0
 pretty_name: Habitat Fetch Robot
+viewer: false
 ---
 
 ![Fetch in action](https://fetchrobotics.borealtech.com/wp-content/uploads/2019/12/4some-e1521959287866-400x300.jpg)
